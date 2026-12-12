@@ -24,9 +24,7 @@ The asset download contains the generated scene, vegetation and material maps. I
 
 **WASD / arrows** move · **Mouse** looks · **Shift** runs · **Space** jumps · **Esc** pauses.
 
-The menu includes landmark shortcuts, fullscreen, mouse sensitivity and three graphics settings. The build has been tested on an Apple M3 using Metal and Forward+ rendering.
-
-The menu groups landmarks in two columns. Settings open on demand; graphics, fullscreen and look sensitivity are saved locally.
+The menu has shortcuts to landmarks and saves your graphics, fullscreen and mouse sensitivity settings locally. The build was tested on an Apple M3 using Metal and Forward+ rendering.
 
 ## Implementation
 
